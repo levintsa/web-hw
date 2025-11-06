@@ -1,0 +1,24 @@
+main .user-box {
+    display: flex;
+    justify-content: space-between;
+    border: var(--boder);
+    border-radius: var(--border-radius);
+    padding: 0.5rem;
+}
+
+main .user-name {
+    font-size: 24px;
+}
+
+main .navigation {
+    font-size: 20px;
+}
+
+main .navigation a {
+    text-decoration: none;
+}
+
+main .navigation .arrow {
+    display: inline;
+    color: lightgrey;
+}

@@ -1,0 +1,203 @@
+:root {
+    --border-color: rgb(185, 185, 185);
+    --border-radius: 6px;
+    --black-color: #333;
+    --caption-color: #3B5998;
+    --footer-font-size: 0.75rem;
+    --border: 1px solid var(--border-color);
+    color: var(--black-color);
+    font-family: Verdana, sans-serif;
+    font-size: 16px;
+}
+
+html {
+    padding: 1rem;
+    min-width: 600px;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+    :root {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 800px) {
+    :root {
+        font-size: 12px;
+    }
+}
+
+header {
+    position: relative;
+}
+
+header .languages {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+header .enter-or-register-box {
+    position: absolute;
+    top: 32px;
+    right: 0;
+}
+
+header nav {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    padding: 0.75rem 0.25rem;
+    margin-top: 1rem;
+}
+
+header nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin-left: 1rem;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: var(--black-color);
+    font-family: "Arial Narrow", sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.middle {
+    margin-top: 1rem;
+    overflow: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+aside {
+    order: 2;
+    flex-basis: 30%;
+}
+
+main {
+    display: flex;
+    order: 1;
+    flex-basis: 70%;
+    justify-content: center;
+}
+
+main .login-form-box {
+    flex-basis: 60%;
+    border: var(--border);
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+}
+
+main .header {
+    padding: 0.25rem;
+    color: var(--caption-color);
+    font-weight: bold;
+    border-bottom: var(--border);
+}
+
+main div div form {
+    padding: 1rem 0.3rem 0.3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+main div div form .field {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+main div div form .field .name {
+    text-align: right;
+    padding-right: 0.5rem;
+    width: 35%;
+    white-space: nowrap;
+}
+
+main div div form .field .value {
+    width: 60%;
+}
+
+main div div form .field .value input {
+    width: 80%;
+}
+
+main div div form .field .error {
+    color: red;
+    font-size: var(--footer-font-size);
+    width: 60%;
+}
+
+main div div form .checkbox-field,
+main div div form .button-field {
+    align-self: flex-end;
+    width: 60%;
+
+}
+
+main div div form .links {
+    margin-top: -0.7rem;
+    align-self: flex-end;
+    font-size: var(--footer-font-size);
+}
+
+main .footer {
+    display: flex;
+    font-size: var(--footer-font-size);
+    border-top: var(--border);
+    padding: 0.25rem;
+    gap: 1rem;
+    flex-direction: row-reverse;
+}
+
+footer {
+    margin-top: 2rem;
+    border-top: var(--border);
+    padding-top: 0.5rem;
+    text-align: center;
+}
+
+aside section {
+    border: var(--border);
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+}
+
+aside section .header {
+    border-bottom: var(--border);
+    padding: 0.25rem;
+    font-weight: bold;
+    color: var(--caption-color);
+}
+
+aside section .header:before {
+    content: "→";
+}
+
+aside section .body {
+    padding: 1rem;
+}
+
+aside section .footer {
+    border-top: var(--border);
+    overflow: auto;
+    padding: 0.25rem;
+}
+
+aside section .footer a {
+    float: right;
+    font-size: var(--footer-font-size);
+}
+
+aside section .footer a:after {
+    content: " →";
+}

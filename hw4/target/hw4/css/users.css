@@ -1,0 +1,29 @@
+main div div {
+    background-color: var(--table-color);
+    padding: 0.3rem;
+    border: var(--table-border);
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+    border-bottom: 0;
+}
+
+main div table thead {
+    font-weight: bold;
+}
+
+main div table {
+    border-collapse: collapse;
+    font-size: 0.87rem;
+    width: 100%;
+    text-align: center;
+}
+
+main div table tbody tr:nth-child(2n+1) {
+    background-color: rgb(248, 248, 248);
+}
+
+main div table th,
+main div table td {
+    padding: 0.3rem;
+    border: var(--table-border);
+}
